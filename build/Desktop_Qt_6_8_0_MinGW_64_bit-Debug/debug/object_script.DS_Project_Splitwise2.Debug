@@ -1,0 +1,12 @@
+debug/main.o
+debug/mainwindow.o
+debug/dashboardwindow.o
+debug/group.o
+debug/user.o
+debug/balancecalculator.o
+debug/addexpensedialog.o
+debug/userprofile.o
+debug/moc_mainwindow.o
+debug/moc_dashboardwindow.o
+debug/moc_addexpensedialog.o
+debug/moc_userprofile.o

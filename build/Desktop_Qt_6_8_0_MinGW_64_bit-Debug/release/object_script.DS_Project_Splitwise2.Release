@@ -1,0 +1,12 @@
+release/main.o
+release/mainwindow.o
+release/dashboardwindow.o
+release/group.o
+release/user.o
+release/balancecalculator.o
+release/addexpensedialog.o
+release/userprofile.o
+release/moc_mainwindow.o
+release/moc_dashboardwindow.o
+release/moc_addexpensedialog.o
+release/moc_userprofile.o
